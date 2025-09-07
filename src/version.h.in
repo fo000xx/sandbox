@@ -1,0 +1,5 @@
+enum version {
+    vers_major = @Timetracker_VERSION_MAJOR@,
+    vers_minor = @Timetracker_VERSION_MINOR@,
+    vers_patch = @Timetracker_VERSION_PATCH@,
+};
