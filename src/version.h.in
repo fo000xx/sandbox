@@ -1,5 +1,5 @@
 enum version {
-    vers_major = @Timetracker_VERSION_MAJOR@,
-    vers_minor = @Timetracker_VERSION_MINOR@,
-    vers_patch = @Timetracker_VERSION_PATCH@,
+    vers_major = @sandbox_VERSION_MAJOR@,
+    vers_minor = @sandbox_VERSION_MINOR@,
+    vers_patch = @sandbox_VERSION_PATCH@,
 };
