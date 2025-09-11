@@ -1,2 +1,6 @@
+# system files
+.DS_store
+
+#build artefacts
 build/
 src/version.h
