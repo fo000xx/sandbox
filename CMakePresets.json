@@ -13,10 +13,10 @@
             "hidden": true,
             "binaryDir": "${sourceDir}/build/${presetName}/",
             "cacheVariables": {
-                //"CMAKE_C_COMPILER": "clang.exe",
-                //"CMAKE_CXX_COMPILER": "clang++.exe", // linux/mac
-                "CMAKE_C_COMPILER": "clang-cl.exe",
-                "CMAKE_CXX_COMPILER": "clang-cl.exe", // windows
+                "CMAKE_C_COMPILER": "clang",
+                "CMAKE_CXX_COMPILER": "clang++", // linux/mac
+                //"CMAKE_C_COMPILER": "clang-cl.exe",
+                //"CMAKE_CXX_COMPILER": "clang-cl.exe", // windows
                 // "CMAKE_TOOLCHAIN_FILE": "$env{VCPKGROOT}\\scripts\\buildsystems\\vcpkg.cmake",
                 "CMAKE_CXX_STANDARD": "20",
                 "CMAKE_CXX_STANDARD_REQUIRED": "ON",
